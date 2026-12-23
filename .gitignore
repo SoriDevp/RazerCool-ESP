@@ -1,0 +1,23 @@
+# Entorno y secretos
+.env
+.env.local
+firmware/include/secrets.h
+
+# Firmware ESP32 (PlatformIO)
+firmware/.pio/
+firmware/.vscode/.browse.c_cpp.db*
+firmware/.vscode/c_cpp_properties.json
+firmware/.vscode/launch.json
+
+# Cliente C# / .NET
+desktop-dotnet/RazerCool.Desktop/bin/
+desktop-dotnet/RazerCool.Desktop/obj/
+desktop-dotnet/bin/
+desktop-dotnet/obj/
+dist/
+*.user
+
+# Logs y SO
+*.log
+.DS_Store
+Thumbs.db
